@@ -1,0 +1,243 @@
+@media (max-width: 1023px) {
+  .session-slots-txt{
+    padding: 15px 20px;
+}
+.session-slots-txt ul{
+    gap: 1px;
+}
+.session-slots-txt h1 a{
+    font-size: 1.3rem;
+}
+.session-slots-txt p{
+    font-size: 0.7rem;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.session-slots-txt button{
+    padding: 5px 20px;
+    font-size: 0.8rem;
+}
+.session-slots-img{
+    width: 100%;
+    height: 400px;
+   
+}
+.book-session-slot{
+    padding-inline: 15px;
+     gap: 15px;
+}
+.session-slots{
+    width: 37%;
+    height: 700px;
+   
+}
+
+}
+
+@media (max-width: 860px){
+    .About-sec{
+        flex-direction: column;
+        height: auto;
+    }
+    .About-box{
+        width: 100%;
+    }
+    .About-txt{
+        padding-top: 10px;
+        padding-bottom: 20px;
+    }
+    .About-txt h1{
+    font-family: "Playfair Display", serif;
+    font-weight: 100;
+    font-size: 2.5rem;
+    margin-top: 7%;
+   }
+   .About-txt h2{
+    font-size: 1.1rem;
+    font-weight: 300;
+    margin-top: 9%;
+
+   }
+   .About-txt button{
+    color: #fff;
+    margin-top: 15%;
+}
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-box {
+    margin-bottom: 10px;
+  }
+
+  .footer-bottom {
+    margin-top: 10px;
+  }
+  .footer-bottom {
+  text-align: center;
+  padding-top: 10px;
+  margin-top: 10px;
+  border-top: 1px solid #000000;
+  font-size: 14px;
+}
+}
+
+
+@media (max-width: 734px) {
+    /* .About-sec{
+       display: none;
+    } */
+     /* .hero-text-box{
+        height: auto;
+        padding-top: 20px;
+     }
+     .hero-text-box h1{
+        font-size: 2rem;
+     } */
+    
+    .nav-links ul{
+        /* display: none; */
+        flex-direction: column;
+       width: 60%;
+       height: 100vh;
+       background-color: rgb(73, 72, 72);
+       position: absolute;
+         top: 0;
+          right: 0;
+         text-align: end;
+         padding-top: 10%;
+         gap: 20px;
+         display: none;
+
+    }
+    .nav-close-bttn{
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        color: rgb(20, 123, 179);
+    }
+    .nav-close-bttn:hover{
+        color: rgb(3, 30, 45);
+
+    }
+
+    .nav-links ul.active{
+        display: flex;
+    }
+    .nav-links ul li a{
+        font-size: 1.2rem;
+        font-weight: 500;
+        padding-inline: 5px;
+        color: aliceblue;
+
+    }
+    .nav-links ul li a:hover{
+        color: rgb(18, 104, 50);
+    }
+
+    .nav-hunger-bug{
+        display: block;
+        cursor: pointer;
+    }
+    .nav-hunger-bug a{
+        color: rgba(0, 0, 0, 0.771);
+        text-decoration: none;
+        
+    }
+    .hero-sec{
+        flex-direction: column;
+        height: auto;
+    }
+    .hero-image{
+        width: 100%;
+        height: 600px;
+    }
+    .hero-text-box{
+        position: static;
+        width: 100%;
+        height: 350px;
+    }
+    
+}
+@media (max-width: 711px){
+   .book-session-slot{
+    flex-direction: column;
+    padding-bottom: 15px;
+} 
+.book-session-sec{
+    height: auto;
+}
+.session-slots{
+    width: 100%;
+    margin-block: 5px;
+}
+}
+@media(max-width: 500px){
+    .form-row {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 541px) {
+    .hero-text-box{
+        height: auto;
+        padding-top: 20px;
+     }
+     .hero-text-box h1{
+        font-size: 2rem;
+     }
+}
+
+@media (max-width: 380px){
+ 
+    .hero{
+    position: relative;
+    margin-inline: 4px;
+}
+  .About-txt h1{
+    font-family: "Playfair Display", serif;
+    font-weight: 100;
+    font-size: 2.2rem;
+    margin-top: 15%;
+}
+.About-txt h2{
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 8%;
+
+}
+.About-txt p{
+    font-size: 0.7rem;
+    font-weight: 300;
+
+}  
+   .book-sec-heading h1{
+    font-size: 2rem;
+    padding-inline: 6px;
+
+   } 
+    .hero-text-box{
+        height: auto;
+        padding: 30px 20px;
+    }
+    .hero-text-box h1{
+        font-size: 1.5rem;
+    }
+     .nav-close-bttn{
+        position: absolute;
+        top: 20px;
+        right: 10px;
+    }
+    .hero-text-box a button{
+        font-size: 1rem;
+        padding: 5px 10px;
+    }
+     .nav-links ul li a{
+        font-size: 0.8rem;
+     }
+}

@@ -1,0 +1,402 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+     background-color: rgb(246, 244, 241);
+}
+header{
+     position: sticky;
+     top: 0;
+     z-index: 40;
+}
+
+nav{
+    padding-inline: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 15px;
+    background-color: rgb(246, 244, 241);
+   
+}
+.nav-hunger-bug{
+    display: none;
+}
+.nav-logo{
+    font-size: 1.7rem;
+    color: rgb(6, 62, 6);
+    font-weight: 300;
+
+
+}
+.nav-links ul{
+ display: flex;
+ gap: 15px;
+ align-items: center;
+}
+
+.nav-links ul li{
+    list-style: none;
+    font-size: 0.9rem;
+    margin-inline: 10px;
+    
+}
+.nav-links ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: 300;
+    color: rgb(6, 62, 6);
+}
+.nav-close-bttn{
+    display: none;
+}
+
+.hero{
+    position: relative;
+    margin-inline: 30px;
+}
+.hero-sec{
+    width: 100%;
+    height: 750px;
+    background-color: black;
+    display: flex;
+    
+}
+.hero-image{
+    width: 50%;
+    height: 100%;
+    background-color: rgba(255, 228, 196, 0.186);
+}
+.hero-image img{
+    width: 100%;
+    height: 100%;
+}
+.hero-text-box{
+    position: absolute;
+    top: 35%;
+    left: 35%;
+    background-color: #fff;
+    width: 450px;
+    height: 380px;
+    padding: 50px 50px;
+    text-align: center;
+}
+.hero-text-box h1{
+    font-family: "Playfair Display", serif;
+    font-size: 2.4rem;
+    font-weight: 200;
+    margin-bottom: 15px;
+    color: rgb(4, 28, 4);
+
+
+}
+.hero-text-box p{
+    font-size: 0.8rem;
+    font-weight: 300;
+    margin-bottom: 5px;
+    color: rgb(6, 62, 6);
+
+    
+
+}
+.bttn{
+    font-size: 0.9rem;
+    padding: 10px 40px;
+    margin-top: 20px;
+    background-color: rgb(4, 36, 15);
+    border: none;
+    transition: transform 0.5s ease;
+    
+
+}
+.bttn:hover{
+    background-color: #fff;
+    color: rgb(4, 36, 4);
+    border: solid 1px rgb(4, 36, 4);
+    
+
+}
+
+.hero-text-box button {
+    text-decoration: none;
+    color: white;
+    
+}
+
+
+.book-session-sec{
+    width: 100%;
+    /* height: 1000px; */
+    height: auto;
+}
+
+.book-sec-heading h1{
+    padding-block: 30px;
+    font-family: "Playfair Display", serif;
+    text-align: center;
+    font-size: 2.6rem;
+    font-weight: lighter;
+    color: rgb(4, 36, 4);
+    
+}
+.book-session-slot{
+    height: 100%;
+    padding-inline: 30px;
+    display: flex;
+     gap: 30px;
+     padding-top: 10px;
+     justify-content: center;
+}
+.session-slots{
+   width: 25%;
+    height: 1170px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(162, 161, 161);
+    border-radius: 20px;
+    
+   
+}
+.session-slots-img{
+    width: 100%;
+    height: 650px;
+   
+}
+.session-slots-img img{
+width: 100%;
+height: 100%;
+
+}
+.session-slots-txt{
+    padding: 20px 40px;
+}
+.session-slots-txt ul{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 20px;
+}
+.session-slots-txt ul li{
+    font-size: 0.9rem;
+    list-style: none;
+    color: rgb(4, 36, 4);
+
+}
+.session-slots-txt h1 a{
+    font-size: 1.5rem;
+    font-weight: 300;
+    text-decoration: none;
+    color: rgb(5, 45, 5);
+}
+.session-slots-txt h1 a:hover{
+    color: rgb(40, 82, 40);
+    text-shadow: 1px 5px 20px rgb(185, 183, 183);
+
+}
+.session-slots-txt p{
+     font-size: 0.9rem;
+     font-weight: 300;
+     padding-top: 20px;
+    padding-bottom: 20px;
+    border-bottom: solid 1px rgb(189, 187, 187);
+}
+
+
+.session-slots-txt button:hover{
+       color: rgb(4, 36, 4);
+
+}
+.session-slots-txt button{
+    padding: 5px 30px;
+    color: #fff;
+    
+}
+
+.About-sec{
+    height: 840px;
+    width: 100%;
+    background-color: rgba(131, 165, 152, 0.458);
+    position: relative;
+    display: flex;
+
+}
+.About-box{
+    width: 50%;
+    height: 100%;
+    
+}
+.About-txt{
+    padding-top: 50px;
+    padding-inline: 50px 8%;
+}
+.About-box img{
+    width: 100%;
+    height: 100%;
+}
+.About-txt h1{
+    font-family: "Playfair Display", serif;
+    font-weight: 100;
+    font-size: 2.9rem;
+    margin-top: 15%;
+}
+.About-txt h2{
+    font-size: 1.1rem;
+    font-weight: 300;
+    margin-top: 8%;
+
+}
+.About-txt p{
+    font-size: 0.9rem;
+    font-weight: 300;
+
+}
+
+.About-txt button{
+    color: #fff;
+    margin-top: 30%;
+}
+.owl-carousel{
+    padding-inline: 20px;
+}
+
+.footer {
+    background-color: rgb(29, 100, 54);
+  padding: 60px 8%;
+  font-family: 'Poppins', sans-serif;
+  color: #ffffff;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-box {
+  flex: 1 1 200px;
+  min-width: 200px;
+}
+
+.footer-logo {
+    font-size: 2rem;
+  color: #F97316;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer h3 {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+}
+
+.footer ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  transition: 0.3s ease;
+}
+
+.footer ul li a:hover {
+  color: #F97316;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  margin-top: 40px;
+  border-top: 1px solid #E2E8F0;
+  font-size: 14px;
+}
+
+.booking-section {
+    background: #f0fff4;
+    padding: 50px 20px;
+}
+
+.booking-container {
+    max-width: 500px;
+    background: #ffffff;
+    padding: 30px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.booking-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2e7d32;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #c8e6c9;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #66bb6a;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.form-row input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #c8e6c9;
+    border-radius: 6px;
+}
+
+.form-row  button {
+    width: 100%;
+    padding: 12px;
+    background: #66bb6a;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-row button:hover {
+    background: #4caf50;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+}
+
+
+
+
+
+
+
+

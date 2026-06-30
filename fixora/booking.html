@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking-Page</title>
+     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <section class="booking-section">
+    <div class="booking-container">
+        <h2>Book a Service</h2>
+
+        <form id="bookingForm" action="https://docs.google.com/spreadsheets/d/1cQ6TIh6mSFg_-ZCFkXvpWO2iJC3Ms_vuUpSRi1bYHYs/edit?gid=0#gid=0">
+
+            <div class="form-group">
+                <input type="text" id="name" placeholder="Full Name" name="Name" required>
+            </div>
+
+            <div class="form-group">
+                <input type="email" id="email" placeholder="Email Address" name="Email" required>
+            </div>
+
+            <div class="form-group">
+                <input type="tel" id="phone" placeholder="Mobile Number" name="Phone" required>
+                <small class="error" id="phoneError"></small>
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="address" placeholder="Full Address" name="Address" required>
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="pincode" placeholder="Pin Code" name="Pin" required>
+                <small class="error" id="pinError"></small>
+            </div>
+
+            <div class="form-group">
+                <select id="service" name="Service" required>
+                    <option value="">Select Service</option>
+                    <option>Electrician</option>
+                    <option>Plumber</option>
+                    <option>Wall Painting Services</option>
+                    <option>Cleaning</option>
+                    <option>Carpenter</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <input type="date" id="date" name="Date" required>
+                <input type="time" id="time" name="Time" required>
+            </div>
+
+            <button  name="btn" style="background-color: rgb(13, 24, 13);color: white; cursor: pointer; padding: 5px 20px;border: none;" type="submit" >Book Now</button>
+
+        </form>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+<script>
+
+let url = "https://script.google.com/macros/s/AKfycbz8-B-7Z7796Asw2xaLmkyvxb2mYS0xBIGwQW8RQmOPjTfhqUJeWuIlPnxp_1XOTjuwhg/exec";
+
+let form = document.querySelector("#bookingForm");
+
+form.addEventListener("submit",(e)=>{
+
+e.preventDefault();
+
+let btn = form.querySelector("button");
+
+btn.innerHTML = "Submitting...";
+btn.disabled = true;
+
+let data = new FormData(form);
+
+fetch(url,{
+method:"POST",
+body:data
+})
+.then((res)=>res.text())
+.then((finalres)=>{
+
+console.log(finalres);
+
+btn.innerHTML = "Submit";
+btn.disabled = false;
+
+form.reset();
+
+});
+
+});
+
+</script>
+
+<!-- <script>
+
+let url = "https://script.google.com/macros/s/AKfycbxoG-EbH_TMlvrAhpC9zDmOR4hULoeeHY485bK5eJcJuYq0WwBf1Xo9FiRtre8PaQf2/exec";
+
+let form = document.querySelector("#bookingForm");
+
+form.addEventListener("submit",(e)=>{
+
+    e.preventDefault();
+
+    let btn = form.querySelector("button");
+    btn.innerHTML = "Submitting...";
+
+    let D = new FormData(form);
+
+    fetch(url,{
+        method:"POST",
+        body:D
+    })
+    .then((res)=>res.text())
+    .then((finalres)=>{
+        console.log(finalres);
+        btn.innerHTML = "Submit";
+        form.reset();
+    });
+
+});
+
+</script> -->
+
+<!-- <script>
+    let url = 'https://script.google.com/macros/s/AKfycbxoG-EbH_TMlvrAhpC9zDmOR4hULoeeHY485bK5eJcJuYq0WwBf1Xo9FiRtre8PaQf2/exec'
+    let form =document.querySelector('#bookingForm');
+    form.addEventListener('submit',(e)=>{
+        e.target.btn.innerHTML = "Submiting..";
+        let D=new formData(form);
+        fetch(url,{
+            method:"POST",
+            body:D
+        }).then((res)=>res.text())
+        .then((finalres)=>{
+            console.log(finalres)
+            e.target.btn.innerHTML = "Submit."
+        })
+        e.preventDefault();
+    })
+</script> -->
+</body>
+</html>
